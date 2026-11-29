@@ -138,6 +138,7 @@ _Where's the open football data?_
 - [milkysunshine91/sport_db.Football :octocat:](https://github.com/milkysunshine91/sport_db.Football) - general purpose football database
 - [orlandoaleman/FootballAppResources :octocat:](https://github.com/orlandoaleman/FootballAppResources)
 - [Football Betting Predictions - Fully Settled Log (Kaggle)](https://www.kaggle.com/datasets/aibettingtips/football-betting-predictions-fully-settled-log) - football predictions settled against real final scores (losses included) with odds, closing odds and closing-line value per pick; CC BY 4.0
+- [Sports Data Platform Python Examples :octocat:](https://github.com/ponkratenkodenis-dot/sports-data-platform-python-examples) - MIT-licensed Python and pandas scripts (historical standings 1938-2026, match stats without zero-padding, closing-odds CLV and SQLite cursor sync) for the [Sports Data Platform OpenAPI 3.1 API](https://sportsdataplatform.me/docs) (free Sandbox tier)
  
 
 ## Stadium Datasets
