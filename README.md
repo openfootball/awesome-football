@@ -133,6 +133,7 @@ _Where's the open football data?_
 
 ### Misc
 
+- [FameMetric football-player Instagram snapshot](https://famemetric.com/en/charts/ig/football-players?via=fm-openfootball) - [downloadable CSV](https://famemetric.com/data/instagram/football-players.csv) of 615 observed accounts (November 16-18, 2026), with within-sample ranks, follower counts, rounding flags, observation timestamps, and original account URLs.
 - [jokecamp/FootballData :octocat:](https://github.com/jokecamp/FootballData) - a hodgepodge of JSON and CSV football data
 - [llimllib/soccerdata :octocat:](https://github.com/llimllib/soccerdata) - a collection of soccer results
 - [milkysunshine91/sport_db.Football :octocat:](https://github.com/milkysunshine91/sport_db.Football) - general purpose football database
