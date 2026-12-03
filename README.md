@@ -139,6 +139,7 @@ _Where's the open football data?_
 - [orlandoaleman/FootballAppResources :octocat:](https://github.com/orlandoaleman/FootballAppResources)
 - [Football Betting Predictions - Fully Settled Log (Kaggle)](https://www.kaggle.com/datasets/aibettingtips/football-betting-predictions-fully-settled-log) - football predictions settled against real final scores (losses included) with odds, closing odds and closing-line value per pick; CC BY 4.0
 - [Korean League Standings API (GOLMUN TV)](https://thesportswave.net/developers) - free JSON standings for K League 1 and 2 (Final A/B split and regular season) with English team names; no key, CORS enabled; also covers Korean baseball, basketball and volleyball
+- [Firecrawl Alexandria sports stats](https://alexandria.firecrawl.dev/benchmarks/sports-stats?utm_source=awesome-football&utm_medium=integration) - scores, schedules, match events and player stats from sources such as OpenLigaDB and ESPN, with Firecrawl web search alongside, through one Firecrawl API key over MCP or CLI; part of [Firecrawl Alexandria](https://alexandria.firecrawl.dev/?utm_source=awesome-football&utm_medium=integration), a library of data providers
 - [Sports Data Platform Python Examples :octocat:](https://github.com/ponkratenkodenis-dot/sports-data-platform-python-examples) - MIT-licensed Python and pandas scripts (historical standings 1938-2026, match stats without zero-padding, closing-odds CLV and SQLite cursor sync) for the [Sports Data Platform OpenAPI 3.1 API](https://sportsdataplatform.me/docs) (free Sandbox tier)
  
 
