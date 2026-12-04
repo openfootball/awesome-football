@@ -124,6 +124,7 @@ _Where's the open football data?_
 - [estiens/world_cup_json :octocat:](https://github.com/estiens/world_cup_json) - rails backend for a scraper that outputs World Cup data as JSON
 - [sanand0/fifadata :octocat:](https://github.com/sanand0/fifadata) - scraping FIFA world cup data
 - [pratapvardhan/FIFAWorldCup :octocat:](https://github.com/pratapvardhan/FIFAWorldCup) - FIFA World Cup data includes teams data, squad formations, clubs dominance
+- [World Cup match scorelines, 2010-2026](https://jacobiusmakes.github.io/parlayapi-notebooks/world-cup-scorelines-duckdb/#load-the-matches-in-python) - 360 OpenFootball match records with separate regulation, extra-time and shoot-out scores, available as CSV, Parquet and a Croissant descriptor.
 
 
 ### England
