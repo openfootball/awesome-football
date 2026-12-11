@@ -142,6 +142,7 @@ _Where's the open football data?_
 - [Football Betting Predictions - Fully Settled Log (Kaggle)](https://www.kaggle.com/datasets/aibettingtips/football-betting-predictions-fully-settled-log) - football predictions settled against real final scores (losses included) with odds, closing odds and closing-line value per pick; CC BY 4.0
 - [Korean League Standings API (GOLMUN TV)](https://thesportswave.net/developers) - free JSON standings for K League 1 and 2 (Final A/B split and regular season) with English team names; no key, CORS enabled; also covers Korean baseball, basketball and volleyball
 - [Sports Data Platform Python Examples :octocat:](https://github.com/ponkratenkodenis-dot/sports-data-platform-python-examples) - MIT-licensed Python and pandas scripts (historical standings 1938-2026, match stats without zero-padding, closing-odds CLV and SQLite cursor sync) for the [Sports Data Platform OpenAPI 3.1 API](https://sportsdataplatform.me/docs) (free Sandbox tier)
+- [pinnfeed/clv-tracker :octocat:](https://github.com/pinnfeed/clv-tracker) - MIT-licensed, stdlib-only Python script that records the price you took on a match and compares it with Pinnacle's closing price (closing-line value), using a last-prematch snapshot on the free [PinnFeed](https://pinnfeed.io/?utm_source=github.com&utm_medium=referral&utm_campaign=directory-202612) API plan (REST, 30 s delay, soccer and tennis, no card); 18+, educational, no tips
  
 
 ## Stadium Datasets
