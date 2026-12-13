@@ -183,6 +183,8 @@ _Open source apps for match scores, picks, predictions, office pools, and more_
 
 
 
+- [Footalytics](https://footalytics.farvor.com/) - AI football predictions from a Dixon-Coles Poisson model with Elo-style ratings; every prediction is locked before kickoff and graded in a public accuracy ledger.
+
 ## Meta
 
 **License**
