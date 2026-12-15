@@ -121,6 +121,7 @@ _Where's the open football data?_
 ### World Cup
 
 - [openfootball/world-cup :octocat:](https://github.com/openfootball/world-cup)
+- [kickofflist.com](https://kickofflist.com) - unofficial Women's World Cup 2027 fan guide: all 64 matches as a browsable schedule (date, group, venue, city) with final draw results (8 groups, 29 confirmed teams) and a free [ICS calendar feed](https://kickofflist.com/womens-world-cup-2027/calendar.ics) of all 64 matches
 - [import-io/worldcup2014 :octocat:](https://github.com/import-io/worldcup2014) - World cup data
 - [estiens/world_cup_json :octocat:](https://github.com/estiens/world_cup_json) - rails backend for a scraper that outputs World Cup data as JSON
 - [sanand0/fifadata :octocat:](https://github.com/sanand0/fifadata) - scraping FIFA world cup data
