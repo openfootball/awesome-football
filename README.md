@@ -149,6 +149,7 @@ _Where's the open football data?_
 ## Stadium Datasets
 
 - [openfootball/stadiums :octocat:](https://github.com/openfootball/stadiums)
+- [Seat Viewpoint 3D Football Stadiums](https://seatvp.com/sports/soccer) ([:octocat: seatvp-mcp](https://github.com/boh5/seatvp-mcp)) - MIT open-source multilingual stadium metadata dataset & MCP server paired with free, no-login 3D stadium seat views across 289 global venues (incl. [San Siro](https://seatvp.com/venues/san-siro), [Anfield](https://seatvp.com/venues/anfield), and [Stamford Bridge](https://seatvp.com/venues/stamford-bridge))
 
 
 ## Football Apps
