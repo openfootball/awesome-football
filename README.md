@@ -133,6 +133,7 @@ _Where's the open football data?_
 
 - [engsoccerdata :octocat:](https://github.com/jalapic/engsoccerdata) - all top 4 tier football matches in England 1888-2014; collected by James Curley
 - [Premier League score validation, 2023-2026](https://gyeonggipan.com/resources/epl-2023-26-score-validation/) - 1,140 Premier League matches from openfootball/football.json compared with Football Charts on half-time and full-time scores, incl. the 54 goalless matches that have no half-time score in the source; CSV and JSON with Python and R scripts; CC BY 4.0 (page in Korean with an English summary)
+- [Premier League 2022/23 match forecasts and results](https://eric2003yuan-sys.github.io/scenariomark/football.html) - FiveThirtyEight SPI probabilities and full-time 1/X/2 outcomes for all 380 fixtures, with a [CSV](https://eric2003yuan-sys.github.io/scenariomark/football.csv) and a browser tool for checking Brier and ranked probability scores. CC BY 4.0 data.
 
 
 ### Misc
